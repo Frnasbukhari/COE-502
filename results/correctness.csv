@@ -1,0 +1,7 @@
+graph,version,threads,iterations,final_max_change,rank_sum,max_diff_vs_serial
+pr_u10k_100k.txt,serial,1,13,5.227491e-11,1.000000000000,0
+pr_u10k_100k.txt,static,8,13,5.227491e-11,1.000000000000,0.0
+pr_u10k_100k.txt,dynamic,8,13,5.227491e-11,1.000000000000,0.0
+pr_s10k_100k.txt,serial,1,16,8.938539e-11,1.000000000000,0
+pr_s10k_100k.txt,static,8,16,8.938539e-11,1.000000000000,0.0
+pr_s10k_100k.txt,dynamic,8,16,8.938539e-11,1.000000000000,0.0
